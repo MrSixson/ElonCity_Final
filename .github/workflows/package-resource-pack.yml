@@ -1,0 +1,59 @@
+name: Package ElonCity Final Ultimate
+
+on:
+  push:
+    branches:
+      - feature/modern-complete-foundation
+    paths:
+      - "manifest.json"
+      - "pack_icon.png"
+      - "splashes.json"
+      - "texts/**"
+      - "textures/**"
+      - "ui/**"
+      - ".github/workflows/package-resource-pack.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout feature branch
+        uses: actions/checkout@v4
+
+      - name: Validate pack JSON
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          roots = [Path("manifest.json"), Path("splashes.json"), Path("texts/languages.json")]
+          roots += list(Path("ui").rglob("*.json"))
+          roots += list(Path("textures").rglob("*.json"))
+
+          for path in roots:
+              with path.open("r", encoding="utf-8") as file:
+                  json.load(file)
+              print(f"VALID {path}")
+          PY
+
+      - name: Build installable mcpack
+        shell: bash
+        run: |
+          mkdir -p build/ElonCity_Final_Ultimate
+          cp manifest.json pack_icon.png splashes.json build/ElonCity_Final_Ultimate/
+          cp -R texts textures ui build/ElonCity_Final_Ultimate/
+          cd build/ElonCity_Final_Ultimate
+          zip -r ../ElonCity_Final_Ultimate.mcpack .
+
+      - name: Upload test package
+        uses: actions/upload-artifact@v4
+        with:
+          name: ElonCity_Final_Ultimate_mcpack
+          path: build/ElonCity_Final_Ultimate.mcpack
+          if-no-files-found: error
+          retention-days: 14
