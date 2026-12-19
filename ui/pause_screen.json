@@ -1,0 +1,20 @@
+{
+  "namespace": "pause",
+
+  "pause_button_template@common_buttons.light_text_button": {
+    "size": [
+      "100%",
+      28
+    ],
+    "focus_identifier": "$pressed_button_name",
+    "focus_change_right": "$focus_override_right",
+    "focus_change_left": "$pressed_button_name",
+    "$default_text_color": "#F3F0E8",
+    "$hover_text_color": "#F0D58B",
+    "$pressed_text_color": "#F0D58B",
+    "$locked_text_color": "#69717D",
+    "$light_border_default_color": "#343B46",
+    "$light_border_hover_color": "#D6B15E",
+    "$light_border_pressed_color": "#F0D58B"
+  }
+}
