@@ -35,8 +35,8 @@ The capability boundary is documented in [RESOURCE_PACK_BOUNDARIES.md](RESOURCE_
 
 ## Phase 2 — Inventory, crafting, and containers
 
-- [ ] Audit vanilla 1.19.50 inventory and container UI definitions.
-- [ ] Establish a consistent slot, selection, tooltip, and panel visual language.
+- [x] Audit vanilla 1.19.50 inventory and container UI definitions.
+- [x] Establish the first gold slot and selection visual language using existing pack textures.
 - [ ] Style inventory, crafting, furnace, chest, anvil, enchanting, and other supported containers.
 - [ ] Preserve native item movement, recipe, and container behavior.
 - [ ] Test dense inventories and long localized labels.
