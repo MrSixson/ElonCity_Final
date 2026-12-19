@@ -1,9 +1,6 @@
 {
   "namespace": "start",
 
-  // The target vanilla UI source is Bedrock 1.19.50.2.
-  // Restyle the shared main-menu text button while retaining the vanilla
-  // play/settings control definitions and their pressed-button action names.
   "main_button@common_buttons.light_text_button": {
     "size": [
       "100% - 2px",
