@@ -16,12 +16,20 @@
 - [x] Validate the start-screen JSON syntax.
 - [ ] Validate the pack in a live Bedrock 1.19.50 client.
 
+## Approved Ultimate scope
+
+The approved scope includes: complete Main Menu and Pause Menu visual redesign; Inventory, Crafting, and all supported containers; full HUD and supported crosshair variants; block and item texture overhaul; custom ore, tool, and weapon visuals; fonts and icons; supported animations and visual effects; custom sounds; supported loading and achievement presentation assets; Persian and English localization; mobile and desktop optimization; and supported Resource Pack settings.
+
+The capability boundary is documented in [RESOURCE_PACK_BOUNDARIES.md](RESOURCE_PACK_BOUNDARIES.md). Features requiring gameplay logic, persistence, tracking, or scripting are tracked as a separate companion Behavior Pack / Script API project.
+
 ## Phase 1 — Main menu and navigation
 
 - [x] Retain the existing custom menu background.
 - [x] Apply the first Premium Gold button text and border states.
 - [ ] Complete the main-menu composition while retaining vanilla actions.
-- [ ] Audit and style the pause screen using exact 1.19.50 UI definitions.
+- [x] Audit the vanilla pause button template against the exact 1.19.50.2 sample.
+- [x] Add a Premium Gold override for pause-menu button visual states while preserving vanilla actions and focus navigation.
+- [ ] Complete pause-screen panel/background composition after runtime validation.
 - [ ] Review title, panorama, splash text, and loading-related assets.
 - [ ] Check mouse, touch, controller focus, and aspect ratios.
 
