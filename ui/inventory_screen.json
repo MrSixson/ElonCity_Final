@@ -1,0 +1,40 @@
+{
+  "namespace": "crafting",
+
+  "cell_image": {
+    "type": "image",
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_classic@crafting.cell_image": {
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_normal@crafting.cell_image": {
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_invert@crafting.cell_image": {
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_red@crafting.cell_image": {
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_darkgrey@crafting.cell_image": {
+    "texture": "textures/ui/item_cell"
+  },
+
+  "cell_image_selected@common.cell_image": {
+    "texture": "textures/ui/selected_hotbar_slot"
+  },
+
+  "inventory_label": {
+    "color": "#D6B15E"
+  },
+
+  "crafting_label": {
+    "color": "#F0D58B"
+  }
+}
