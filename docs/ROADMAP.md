@@ -17,8 +17,8 @@
 
 - [x] Define palette, typography principles, spacing, and component states.
 - [x] Audit the current start-screen override and its limitations.
-- [ ] Verify the exact vanilla 1.19.50 start-screen control tree and action bindings.
-- [ ] Build the premium menu composition without replacing native navigation behavior.
+- [x] Verify the exact vanilla 1.19.50.2 start-screen control tree and action bindings.
+- [x] Apply the first Premium Gold button-state styling override while retaining vanilla action definitions.
 - [ ] Check common desktop and mobile aspect ratios and GUI scales.
 
 ## Phase 2 — Core interface
