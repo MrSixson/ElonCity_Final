@@ -40,4 +40,4 @@ This repository is a **resource pack**, not the Minecraft game engine. It can re
 5. Check texture dimensions, alpha, scaling, and memory impact.
 6. Do not mark a feature complete until it has been tested in Bedrock 1.19.50.
 
-See the [design system](docs/DESIGN_SYSTEM.md), [asset audit](docs/ASSET_AUDIT.md), [roadmap](docs/ROADMAP.md), and [main-menu audit](docs/MAIN_MENU_AUDIT.md).
+See the [design system](docs/DESIGN_SYSTEM.md), [asset audit](docs/ASSET_AUDIT.md), [roadmap](docs/ROADMAP.md), [main-menu audit](docs/MAIN_MENU_AUDIT.md), and [capability boundaries](docs/CAPABILITY_BOUNDARIES.md).
