@@ -1,0 +1,28 @@
+{
+  "namespace": "start",
+  "start_screen_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "elon_menu_bg_a": {
+              "type": "image",
+              "texture": "textures/ui/elon_menu_bg",
+              "size": [
+                "110%",
+                "108%"
+              ],
+              "anchor_from": "center",
+              "anchor_to": "center",
+              "keep_ratio": false,
+              "layer": -10,
+              "alpha": 1.0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
