@@ -45,7 +45,7 @@ The design intentionally keeps gold as a state accent rather than outlining ever
 - Exact 1.19.50.2 vanilla control inheritance inspected.
 - The custom override uses the existing registered `start_screen.json` UI file.
 - The original background injection is retained.
-- JSON syntax validation: pending after this implementation commit.
+- Strict JSON syntax validation: passed after implementation.
 - Visual rendering, controller focus, mouse/touch interaction, localization fit, and Bedrock 1.19.50 in-game behavior: pending.
 
 A valid JSON file and a matching vanilla source revision do not replace runtime testing. If the game ignores the shared template override or displays unexpected states, revert this isolated button-style change before altering vanilla control structure.
