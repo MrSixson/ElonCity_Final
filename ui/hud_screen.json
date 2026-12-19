@@ -1,0 +1,23 @@
+{
+  "namespace": "hud",
+
+  "full_progress_bar": {
+    "texture": "textures/ui/experience_bar_full"
+  },
+
+  "empty_progress_bar": {
+    "texture": "textures/ui/experience_bar_empty"
+  },
+
+  "progress_bar_nub": {
+    "texture": "textures/ui/experience_bar_full"
+  },
+
+  "progress_text_label": {
+    "color": "#F0D58B"
+  },
+
+  "hotbar_slot_selected_image": {
+    "texture": "textures/ui/selected_hotbar_slot"
+  }
+}
